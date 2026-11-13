@@ -1,6 +1,11 @@
 ## 配列
 zigで配列を作成し、一度for文で出力してみる。
 
+### 配列定義
+```zig
+const input: []const []const u8 = &.{ "eat", "tea", "tan", "ate", "nat", "bat" };
+```
+
 ### 出力
 ```zig
 // strs: ["eat", "tea", "tan", "ate", "nat", "bat"]

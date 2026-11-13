@@ -1,0 +1,18 @@
+## 配列
+zigで配列を作成し、一度for文で出力してみる。
+
+### 出力
+```zig
+// strs: ["eat", "tea", "tan", "ate", "nat", "bat"]
+for (strs) |c| {
+    std.debug.print("cの値は{s}\n", .{c});
+}
+```
+
+```zsh
+cの値はeat
+cの値はtea
+cの値はtan
+cの値はate
+cの値はnat
+```

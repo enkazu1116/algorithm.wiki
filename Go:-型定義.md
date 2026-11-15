@@ -31,3 +31,13 @@ if setB[1] {
 }
 ```
 [参考記事](https://zenn.dev/smartshopping/articles/5feb3666ba40b2#hashmap%2Fhashset)
+
+## map
+```go
+// mapの作成
+m := make(map[int]int) // 型は適宜
+
+// keyから値を取得
+fmt.Printf("setから値を取得: %d\n", set[int(remainder)])
+```
+

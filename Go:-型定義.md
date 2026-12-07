@@ -65,6 +65,8 @@ if s1 == s2 { return true }
 return strings.Compare(s1, s2)
 ```
 **注意点**
+
 byteで比較する場合は、文字を表すbyteをまとめて読まないと正しい文字として認識できない。
+
 [参考](https://zenn.dev/takotako/articles/54a4a8f2bcef45)を見ると、byteスライスでキャストするのが好ましいとのこと。
 内部的には1文字ずつデコードして、rune単位で走査するためインデックスが飛ぶそう。(AIの回答)
